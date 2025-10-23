@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://kit.fontawesome.com/8ab6f574ef.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./style/global.css" />
+    <title>Jovem Tech</title>
+</head>
+<body>
+    <header class="header">
+        <section class="header-container">
+            <h1 class="header-titulo">AluraFlix</h1>
+            <p class="header-subtitulo">Filmes e Séries</p>
+        </section>
+    </header>
+    <main class="main">
+        <section class="main-container">
+            <form id="form" class="form-midia">
+                <section class="form-container form-principal">
+                    <div class="form-box">
+                        <label for="titulo" class="form-label">Título</label>
+                        <input type="text" id="titulo" name="titulo" class="form-input" required />
+                    </div>
+
+                    <div class="form-box">
+                        <label for="tipo" class="form-label">Tipo</label>
+                        <select id="tipo" name="tipo" class="form-select" required>
+                            <option value="filme">Filme</option>
+                            <option value="serie">Série</option>
+                        </select>
+                    </div>
+
+                    <div class="form-box">
+                        <label for="ano" class="form-label">Ano de lançamento</label>
+                        <input type="number" id="ano" name="ano" class="form-data" min="1900" max="2025" step="1" placeholder="Ex: 2025" required />
+                    </div>
+                </section>
+
+                <!-- NOVO CAMPO PARA URL DA IMAGEM -->
+                <section class="form-container form-imagem">
+                    <div class="form-box">
+                        <label for="imagem" class="form-label">URL da Imagem de Capa</label>
+                        <input type="url" id="imagem" name="imagem" class="form-input" placeholder="https://exemplo.com/imagem.png" />
+                    </div>
+                </section>
+
+                <section class="form-container form-detalhes">
+                    <div class="form-box">
+                        <label for="sinopse" class="form-label">Sinopse</label>
+                        <div class="form-textarea">
+                            <textarea id="sinopse" name="sinopse" class="textarea" rows="4" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-box">
+                        <label class="form-label">Gêneros</label>
+                        <input type="text" id="genero" name="genero" class="form-input" placeholder="Digite um gênero e pressione Enter" />
+                        
+                        <!-- Lista de gêneros agora está vazia e será preenchida pelo JS -->
+                        <div id="generos-lista" class="generos-lista">
+                            <!-- Ex: <span class="dados genero">...</span> será adicionado aqui -->
+                        </div>
+                    </div>
+                </section>
+                <section class="form-container form-botoes">
+                    <div class="form-box">
+                        <button type="reset" class="botao botao-limpar">Limpar Campos</button>
+                        <!-- O texto deste botão será alterado pelo JS -->
+                        <button type="submit" class="botao botao-adicionar">Adicionar</button>
+                    </div>
+                </section>
+            </form>
+            <section class="lista-midias">
+                <div>
+                    <h2 class="titulo-midias">Adicionados Recentemente</h2>
+                </div>
+                
+                <!-- Container de mídias agora está vazio e será preenchido pelo JS -->
+                <section class="midias-container">
+                    <!-- Ex: <section class="midia">...</section> será adicionada aqui -->
+                </section>
+            </section>
+        </section>
+    </main>
+    <footer class="footer">
+        <section class="footer-container">
+            <h2>Eu represento o footer da aplicação e, caso você deseje, pode colocar alguma coisa aqui!</h2>
+        </section>
+    </footer>
+    <!-- Carrega o JS compilado -->
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
+

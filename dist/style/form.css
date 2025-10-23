@@ -1,0 +1,163 @@
+.form-midia {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.form-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-principal .form-box,
+.form-detalhes .form-box,
+.form-imagem .form-box { /* Adicionado seletor */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-principal .form-box {
+    width: 32%;
+    height: 100%;
+} 
+
+/* Adicionado novo bloco de estilo */
+.form-imagem .form-box {
+    width: 100%;
+    height: 100%;
+}
+
+.form-label {
+    font-family: var(--fonte-poppins);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--preto);
+}
+
+.form-input,
+.form-data,
+.form-select,
+.form-textarea,
+.textarea,
+.generos-lista {
+    height: 48px;
+    padding: 8px 12px;
+    background-color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    font-family: var(--fonte-poppins);
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--preto);
+    outline: none;
+    box-shadow: none;
+}
+
+.form-data,
+.form-select {
+    cursor: pointer;
+}
+
+.form-detalhes .form-box {
+    width: 48%;
+    height: 150px;
+}
+
+.form-textarea,
+.generos-lista {
+    width: 100%;
+    height: 100%;
+}
+
+.generos-lista::-webkit-scrollbar,
+.textarea::-webkit-scrollbar {
+  width: 10px;
+  border-radius: 8px;
+  background-color: var(--branco);
+}
+
+.generos-lista::-webkit-scrollbar-thumb,
+.textarea::-webkit-scrollbar-thumb {
+  border-radius: 8px;  
+  background-color: var(--fundo);
+  border: var(--branco) 3px solid;
+}
+
+.form-textarea {
+    padding-right: 0;
+}
+
+.textarea {
+    width: 100%;
+    height: 100%;
+    padding: 0 12px 0 0;
+    border: none;
+    border-radius: 0;
+    resize: none;
+}
+
+.generos-lista {
+    background-color: var(--fundo);
+    border: none;
+    padding: 8px 0;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    row-gap: 8px;
+    column-gap: 16px;
+
+    max-height: 100px;
+    overflow-y: auto;
+}
+
+.generos-lista .genero {
+    height: max-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.generos-lista .genero i {
+    cursor: pointer; 
+}
+
+.form-botoes {
+    display: flex;
+    justify-content: center;
+}
+
+.form-botoes .form-box {
+    width: 350px;
+    height: 48px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-box .botao {
+    width: 160px;
+    height: 100%;
+    border: var(--preto) 1.5px solid;
+    border-radius: 8px;
+    font-family: var(--fonte-poppins);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--preto);
+    cursor: pointer;
+} 
+
+.form-box .botao-limpar {
+    background-color: var(--fundo);
+    color: var(--preto)
+}
+
+.form-box .botao-adicionar {
+    background-color: var(--preto);
+    color: var(--branco);
+    /* Adicionado para suavizar a troca de texto */
+    transition: all 0.2s ease;
+}
